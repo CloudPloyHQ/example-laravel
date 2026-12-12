@@ -7,6 +7,12 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
+## Deploy on CloudPloy
+
+[![Deploy on CloudPloy](https://cloudploy.com/button.svg)](https://cloudploy.com/deploy?repo=https%3A%2F%2Fgithub.com%2FCloudPloyHQ%2Fexample-laravel)
+
+The button opens CloudPloy with this repository filled in. Sign in, check the settings, then create the app.
+
 ## About Laravel
 
 Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
