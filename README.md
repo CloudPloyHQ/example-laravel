@@ -9,9 +9,9 @@
 
 ## Deploy on CloudPloy
 
-[![Deploy on CloudPloy](https://cloudploy.com/button.svg)](https://cloudploy.com/deploy?repo=https%3A%2F%2Fgithub.com%2FCloudPloyHQ%2Fexample-laravel)
+[![Deploy to CloudPloy](https://cloudploy.com/button-cloud.svg)](https://cloudploy.com/deploy?repo=https%3A%2F%2Fgithub.com%2FCloudPloyHQ%2Fexample-laravel&target=cloud) [![Deploy to AWS via CloudPloy](https://cloudploy.com/button-aws.svg)](https://cloudploy.com/deploy?repo=https%3A%2F%2Fgithub.com%2FCloudPloyHQ%2Fexample-laravel&target=aws) [![Deploy to VPS via CloudPloy](https://cloudploy.com/button-vps.svg)](https://cloudploy.com/deploy?repo=https%3A%2F%2Fgithub.com%2FCloudPloyHQ%2Fexample-laravel&target=vps)
 
-The button opens CloudPloy with this repository filled in. Sign in, check the settings, then create the app.
+Each button opens CloudPloy with this repository filled in: on CloudPloy Cloud, on a server in your AWS account, or on your own VPS. Sign in, check the settings, then create the app.
 
 ## About Laravel
 
